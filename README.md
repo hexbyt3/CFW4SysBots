@@ -101,8 +101,6 @@ configs/
 tools/
   mod-chipped/     FAT32 formatter
   unpatched/       FAT32 formatter + TegraRCM suite
-manifests/
-  firmware.json    Firmware download manifest for AetherBlock
 ```
 
 ## Disclaimer
